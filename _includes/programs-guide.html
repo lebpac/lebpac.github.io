@@ -63,7 +63,7 @@
           <h5>{{ program.title | escape }}{% if program.badge %} <span class="program-tag program-tag-badge">{{ program.badge }}</span>{% endif %}</h5>
         </div>
       </header>
-      <p class="program-card-blurb">{{ program.blurb }}</p>
+      <div class="program-card-blurb">{{ program.blurb | markdownify }}</div>
       {%- if program.dates %}
       <dl class="program-facts">
         <div><dt>🎒</dt><dd>{{ program.audience }}</dd></div>

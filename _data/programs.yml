@@ -70,10 +70,10 @@ days:
       - id: wize-code-create-lab
         flyer: /assets/img/programs/winter-2027/wize.webp
         title: "WIZE Code & Create Lab: Scratch Animation & 3D Doodling"
-        short: Coding & 3D Pens
+        short: Code & Create
         emoji: 💻
         category: stem
-        blurb: Kids explore coding and STEM by creating animations and games in ScratchJr, then step away from the screen to design and build with 3D pens. No experience needed.
+        blurb: Kids explore coding and STEM by creating animations and games in Scratch, then step away from the screen to design and build with 3D pens. No experience needed.
         audience: Grades K – 3
         note: A one-time $25 WIZE annual membership fee applies.
         dates: Jan 14 – Mar 4
@@ -81,12 +81,24 @@ days:
         cost: 300 + tax
         url: https://app.amilia.com/store/en/wize-academy-of-vancouver-south-richmond/shop/activities/7537103
 
-      - id: youth-athletics
-        title: Youth Athletics (Outdoor Program)
-        short: Youth Athletics
+      - id: youth-speed-track-prep
+        flyer: /assets/img/programs/winter-2027/youthspeed.webp
+        title: Youth Speed Fundamentals Track Prep Series
+        short: Youth Speed
         emoji: 🏃
         category: active
-        blurb: An outdoor athletics program building speed, agility, and power through sprint mechanics, plyometrics, and games.
+        blurb: |
+          Coach David Duizer (Strength & Conditioning Coach, Naturopathic Doctor) is taking speed training outdoors at L'École Bilingue this winter with a longer, more advanced 9-week series built to prepare young athletes for track season.
+
+          This session focuses on longer sprints. Technique is coached in every class, but the main goals are strength, sprint-specific conditioning, and top-end speed so athletes can maintain their form and speed through the finish line.
+
+          Designed for ages 8-12, the program builds fast-twitch development through proper mechanics, power work, and max-effort sprinting, avoiding endurance work that undermines speed. Progress is measured with professional timing equipment.
+        audience: Ages 8 – 12
+        note: Outdoors, rain or shine. Dress for the weather.
+        dates: Jan 14 – Mar 11
+        time: 3:00 – 5:00 pm
+        cost: "360"
+        url: https://drduizer.com/youth-speed-fundamentals-vancouver/
 
   - name: Fridays
     group: After school
