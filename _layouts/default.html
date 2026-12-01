@@ -13,6 +13,6 @@
 
   </body>
 
-  <script>window.twemoji.parse(document.body);</script>
+  <script>window.twemoji.parse(document.body, { attributes: function () { return { decoding: 'sync' }; } });</script>
 
 </html>
