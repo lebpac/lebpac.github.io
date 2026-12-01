@@ -6,13 +6,13 @@
   <body class="theme-base-pac{% if page.path == 'halloween.md' %} page-halloween{% endif %}">
 
     {% include sidebar.html %}
+    <script>parseEmoji(document.body);</script>
 
     <div class="content container">
       {{ content }}
     </div>
+    <script>parseEmoji(document.querySelector('.content'));</script>
 
   </body>
-
-  <script>window.twemoji.parse(document.body, { attributes: function () { return { decoding: 'sync' }; } });</script>
 
 </html>
