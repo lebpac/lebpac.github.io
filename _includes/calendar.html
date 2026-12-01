@@ -2,6 +2,25 @@
 <script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.10.1/main.min.js" integrity="sha256-XOMgUu4lWKSn8CFoJoBoGd9Q/OET+xrfGYSo+AKpFhE=" crossorigin="anonymous"></script>
 <script>
 
+  // List view repeats multi-day events on every day. Keep only the first row
+  // of each (in the month being viewed), then hide day headings left empty.
+  function collapseMultiDayEvents() {
+    var seen = {};
+    document.querySelectorAll('#calendar .fc-list-event[data-multi]').forEach(function(row) {
+      var id = row.getAttribute('data-multi');
+      row.style.display = seen[id] ? 'none' : '';
+      seen[id] = true;
+    });
+    document.querySelectorAll('#calendar .fc-list-day').forEach(function(day) {
+      var next = day.nextElementSibling, visible = false;
+      while (next && !next.classList.contains('fc-list-day')) {
+        if (next.style.display !== 'none') visible = true;
+        next = next.nextElementSibling;
+      }
+      day.style.display = visible ? '' : 'none';
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function() {
     var calendarEl = document.getElementById('calendar');
     var calendar = new FullCalendar.Calendar(calendarEl, {
@@ -18,6 +37,24 @@
       events: {
         googleCalendarId: 'c_14nf08a52iggcddb4nj4lq3co4@group.calendar.google.com'
       },
+      // Multi-day all-day events: show the date range in the time column.
+      eventDidMount: function(info) {
+        var ev = info.event;
+        if (info.view.type !== 'listMonth' || !ev.allDay || !ev.end) return;
+        var lastDay = new Date(ev.end);
+        lastDay.setDate(lastDay.getDate() - 1); // end is exclusive
+        if (lastDay <= ev.start) return;
+
+        info.el.setAttribute('data-multi', ev.id || ev.url || ev.title);
+        var fmt = { month: 'short', day: 'numeric', year: 'numeric' };
+        if (lastDay.getFullYear() === ev.start.getFullYear()) delete fmt.year;
+        var range = ev.start.toLocaleDateString(undefined, fmt) + ' – ' +
+                    lastDay.toLocaleDateString(undefined, fmt);
+        var timeCell = info.el.querySelector('.fc-list-event-time');
+        if (timeCell && timeCell.firstChild) timeCell.firstChild.nodeValue = range;
+      },
+      eventsSet: function() { setTimeout(collapseMultiDayEvents, 0); },
+      datesSet: function() { setTimeout(collapseMultiDayEvents, 0); },
       eventClick: function(info) {
         info.jsEvent.preventDefault(); // don't let the browser nagivate
 
