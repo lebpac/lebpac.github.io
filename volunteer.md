@@ -10,6 +10,7 @@ Join other parents and get involved with your school community. Everything we do
 
 Here's where we could use a hand right now:
 
+{% comment %}
 <div class="boxed-list-item" markdown="1">
 🍣 Sushi Sensei
 {: .boxed-list-item-heading}
@@ -20,7 +21,9 @@ After years of running Sushi Lunch, Usha is officially retiring on December 15! 
 - What: Oversee setup, lunch distribution, and cleanup.
 - Experience: None! Training and support provided.
 </div>
+{% endcomment %}
 
+{% comment %}
 <div class="boxed-list-item" markdown="1">
 🍕 Slice Specialists
 {: .boxed-list-item-heading}
@@ -31,6 +34,7 @@ Our Pizza Lunch raised over $20,000 last year! Not bad for cheese and pepperoni.
 - What: Help oversee pizza distribution alongside a seasoned specialist.
 - Experience: We'll train you! Enthusiasm for pizza optional.
 </div>
+{% endcomment %}
 
 <div class="boxed-list-item" markdown="1">
 🚲 School Streets Lead
