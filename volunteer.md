@@ -109,6 +109,4 @@ Lunch programs aren't possible without parent volunteers. If you're able to help
 
 {% include link.html link="https://volunteer.lebpac.ca/?event=sushi" text="🍣 Help with sushi lunch (Tuesdays)" %}
 
-{% include link.html link="https://volunteer.lebpac.ca/?event=foodiekids" text="🥗 Help with hot lunch (Wednesdays)" %}
-
 {% include link.html link="https://volunteer.lebpac.ca/?event=pizza" text="🍕 Help with pizza lunch (Thursdays)" %}
