@@ -46,8 +46,7 @@
         if (lastDay <= ev.start) return;
 
         info.el.setAttribute('data-multi', ev.id || ev.url || ev.title);
-        var fmt = { month: 'short', day: 'numeric', year: 'numeric' };
-        if (lastDay.getFullYear() === ev.start.getFullYear()) delete fmt.year;
+        var fmt = { month: 'short', day: 'numeric' };
         var range = ev.start.toLocaleDateString(undefined, fmt) + ' – ' +
                     lastDay.toLocaleDateString(undefined, fmt);
         var timeCell = info.el.querySelector('.fc-list-event-time');
