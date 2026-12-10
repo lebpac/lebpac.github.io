@@ -11,7 +11,7 @@ Take a break from packing lunches. Your mornings will thank you.
 Our popular lunch program resumes after the winter break with a fun new Wednesday vendor and menu.
 
 | Tuesdays   | 🍣 | Minato Sushi
-| Wednesdays | ✨ | _Something new!_
+| Wednesdays | 🥪 | Subway
 | Thursdays  | 🍕 | Panago Pizza
 {: .borderless-table.lunch}
 
