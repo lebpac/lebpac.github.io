@@ -8,7 +8,11 @@ Join other parents and get involved with your school community. Everything we do
 
 ## Volunteer opportunities
 
+We're always looking for volunteers!
+
+{% comment %}
 Here's where we could use a hand right now:
+{% endcomment %}
 
 {% comment %}
 <div class="boxed-list-item" markdown="1">
@@ -36,6 +40,7 @@ Our Pizza Lunch raised over $20,000 last year! Not bad for cheese and pepperoni.
 </div>
 {% endcomment %}
 
+{% comment %}
 <div class="boxed-list-item" markdown="1">
 🚲 School Streets Lead
 {: .boxed-list-item-heading}
@@ -46,6 +51,7 @@ Co-leads are preferred (two heads are better than one!), but a solo lead is abso
 
 And you won't be doing it alone! Previous leads Heather and Sarah will be around to share their knowledge and help ensure a smooth transition.
 </div>
+{% endcomment %}
 
 {% comment %}
 <div class="boxed-list-item" markdown="1">
