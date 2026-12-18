@@ -1165,3 +1165,39 @@ img.emoji {
     font-size: 0.7rem;
   }
 }
+
+/* Yearbook photo albums */
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.album-grid li {
+  display: flex;
+  margin: 0;
+}
+
+.album-grid a {
+  flex: 1;
+  padding: 1rem 0.5rem;
+  border-radius: 12px;
+  background: #f9f9f9;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.album-grid img.emoji {
+  display: block;
+  width: 1.75rem;
+  height: 1.75rem;
+  margin: 0 auto 0.5rem;
+}
+
+@media (max-width: 38em) {
+  .album-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

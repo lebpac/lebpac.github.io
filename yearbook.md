@@ -31,19 +31,16 @@ Snapped a pic that would look great in the yearbook? Share it with us!
   });
 </script>
 
-{% include link.html link="https://ca.books.yearbooks.me/ca/rx4v3kee3aygeujc4nyjcptbxkdgspyrw" text="🍔 Welcome Back BBQ" %}
-
-{% include link.html link="https://ca.books.yearbooks.me/ca/3gjaq8tn4ykfgbukwch4us5wv8juk3ygg" text="🏃 Cross Country" %}
-
-{% include link.html link="https://ca.books.yearbooks.me/ca/uc7enrc4bj35sqb79bhwn45x7yg9rjds3" text="🎃 Halloween" %}
-
-{% include link.html link="https://ca.books.yearbooks.me/ca/7fwvnhs68cgvrrpr3efskeufha97mp3xv" text="🎉 Spirit Days" %}
-
-{% include link.html link="https://ca.books.yearbooks.me/ca/xe7be6te9xkh9scbc5cx3upmuxue4xrjq" text="⚽ Sports" %}
-
-{% include link.html link="https://ca.books.yearbooks.me/ca/v4gaw3g9k7yymdvnj9t57etg36xnrw9n4" text="🚌 Field Trips" %}
-
-{% include link.html link="https://ca.books.yearbooks.me/ca/panryu4nvyw7e99cjuvnesc5frhfsgvm7" text="🎓 Grade 7" %}
+- [🍔 Welcome Back BBQ](https://ca.books.yearbooks.me/ca/rx4v3kee3aygeujc4nyjcptbxkdgspyrw){:target="_blank"}
+- [🎃 Halloween](https://ca.books.yearbooks.me/ca/uc7enrc4bj35sqb79bhwn45x7yg9rjds3){:target="_blank"}
+- [❄️ Winter Magic](https://ca.books.yearbooks.me/ca/vfdh9tfwge5pnjtccsca7k9s599vr544t){:target="_blank"}
+- [🎉 Spirit Days](https://ca.books.yearbooks.me/ca/7fwvnhs68cgvrrpr3efskeufha97mp3xv){:target="_blank"}
+- [🚌 Field Trips](https://ca.books.yearbooks.me/ca/v4gaw3g9k7yymdvnj9t57etg36xnrw9n4){:target="_blank"}
+- [😄 Happy Snaps](https://ca.books.yearbooks.me/ca/r6maanfavy9rf3x8msjrm9fb5ghu85hny){:target="_blank"}
+- [🏃 Cross Country](https://ca.books.yearbooks.me/ca/3gjaq8tn4ykfgbukwch4us5wv8juk3ygg){:target="_blank"}
+- [⚽ Sports](https://ca.books.yearbooks.me/ca/xe7be6te9xkh9scbc5cx3upmuxue4xrjq){:target="_blank"}
+- [🎓 Grade 7](https://ca.books.yearbooks.me/ca/panryu4nvyw7e99cjuvnesc5frhfsgvm7){:target="_blank"}
+{: .album-grid}
 
 ---
 
